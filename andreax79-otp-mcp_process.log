@@ -1,0 +1,4 @@
+[2026-01-13 17:40:00] [INFO] 开始处理项目 andreax79-otp-mcp
+[2026-01-13 17:40:05] [INFO] 步骤2: 阅读代码完成 - 项目类型: Python MCP服务端项目, 使用FastMCP框架, 支持stdio/SSE/HTTP Stream协议
+[2026-01-13 17:41:00] [INFO] 步骤3.3: 构建项目成功 - 包名: iflow-mcp_andreax79_otp-mcp-server, 版本: 0.3.0
+[2026-01-13 18:10:00] [INFO] 步骤3.4: 本地测试成功 - 发现5个工具: list_otp_tokens, get_details, calculate_otp_codes, add_token, delete_token
